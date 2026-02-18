@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="products">
+    <h2>Premium Architectural Assets</h2>
+    <div class="product-grid">
+        {% for product in products %}
+        <div class="product-card">
+            <h3>{{ product.name }}</h3>
+            <p>₹{{ product.price }}</p>
+            <a href="/add_to_cart/{{ product.id }}" class="buy-btn">Add to Cart</a>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+
+{% endblock %}
